@@ -1,0 +1,14 @@
+node_modules/
+npm-debug.log*
+.env
+*.token
+*_session.json
+*.key
+*.cok
+*.cok.cid
+*.zip
+*.7z
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
